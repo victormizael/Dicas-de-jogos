@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>GuiadosJogos – Dicas de Free Fire, Roblox e Mais</title>
+<meta name="description" content="GuiadosJogos traz dicas de Free Fire, Roblox, códigos, sensibilidade, Robux legal e muito mais. Conteúdo 100% seguro e atualizado.">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Press+Start+2P&display=swap" rel="stylesheet">
+
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family:'Roboto', sans-serif; background:#121212; color:#f4f4f4; scroll-behavior:smooth; }
+  a { text-decoration:none; color:#00ff99; }
+  a:hover { color:#ff0066; }
+  h1,h2,h3,h4 { font-family:'Press Start 2P', cursive; color:#00ff99; margin-bottom:15px; }
+  p, li { margin-bottom:10px; line-height:1.6; color:#ccc; }
+  ul { margin-left:20px; }
+
+  header { background:#1b1b1b; padding:20px; text-align:center; position:fixed; top:0; width:100%; z-index:1000; border-bottom:3px solid #00ff99; transition: top 0.3s; }
+  header h1 { font-size:24px; }
+  header p { font-size:14px; color:#ccc; }
+
+  nav { background:#222; padding:10px; text-align:center; position:fixed; top:70px; width:100%; z-index:999; border-bottom:2px solid #00ff99; transition: top 0.3s; }
+  nav a { margin:0 15px; font-weight:bold; cursor:pointer; transition:0.3s; }
+
+  .container { 
+    max-width:1000px; 
+    margin:auto; 
+    padding:20px; 
+    display:none; 
+    padding-top: 150px; /* espaço para header+nav fixos */
+  } 
+  .active { display:block; }
+
+  .post-card { background:#1e1e1e; padding:20px; margin-bottom:20px; border-left:5px solid #00ff99; transition:0.3s; cursor:pointer;}
+  .post-card:hover { background:#272727; border-left-color:#ff0066; }
+
+  footer { background:#1b1b1b; color:#ccc; text-align:center; padding:20px; margin-top:20px; font-size:13px; border-top:3px solid #00ff99; }
+  footer a { color:#00ff99; margin:0 5px; }
+  footer a:hover { color:#ff0066; }
+
+  .top-btn { position:fixed; bottom:20px; right:20px; background:#00ff99; color:#1b1b1b; padding:12px 18px; cursor:pointer; border:none; border-radius:5px; font-weight:bold; box-shadow:0 4px 6px rgba(0,0,0,0.3); transition:0.3s; }
+  .top-btn:hover { background:#ff0066; color:#fff; }
+
+  .post-link { color:#00ff99; font-weight:bold; }
+  .post-link:hover { color:#ff0066; }
+
+  .ad-container { text-align:center; margin:20px 0; }
+</style>
+
+<script>
+function showPage(pageId){
+  const pages = document.querySelectorAll('.container');
+  pages.forEach(p => p.classList.remove('active'));
+  const page = document.getElementById(pageId);
+  page.classList.add('active');
+  window.scrollTo({top:0, behavior:'smooth'});
+
+  // Histórico para botão voltar funcionar
+  if (history.state?.page !== pageId) {
+    history.pushState({page: pageId}, "", "#" + pageId);
+  }
+}
+
+// Inicializa página
+window.onload = () => { 
+  const initialPage = location.hash ? location.hash.substring(1) : 'inicio';
+  showPage(initialPage); 
+  window.scrollTo(0,0);
+};
+
+// Detecta o botão voltar/avançar do navegador/celular
+window.addEventListener("popstate", (event) => {
+  const pageId = event.state?.page || 'inicio';
+  showPage(pageId);
+});
+
+// Header/nav desaparecem ao rolar para baixo
+let lastScrollTop = 0;
+window.addEventListener("scroll", function() {
+  const header = document.querySelector("header");
+  const nav = document.querySelector("nav");
+  let st = window.pageYOffset || document.documentElement.scrollTop;
+  if (st > lastScrollTop && st > 100){
+    header.style.top = "-70px"; 
+    nav.style.top = "0px";
+  } else {
+    header.style.top = "0";
+    nav.style.top = "70px";
+  }
+  lastScrollTop = st <= 0 ? 0 : st;
+}, false);
+</script>
+
+</head>
+<body>
+
+<header>
+  <h1>GuiadosJogos</h1>
+  <p>Dicas de Free Fire, Roblox e outros jogos – 100% legal e seguro</p>
+</header>
+
+<nav>
+  <a onclick="showPage('inicio')">Início</a>
+  <a onclick="showPage('dicas')">Dicas</a>
+  <a onclick="showPage('codigos')">Códigos</a>
+  <a onclick="showPage('termos')">Termos e Políticas</a>
+</nav>
+
+<!-- PÁGINA INICIAL -->
+<div class="container" id="inicio">
+  <section>
+    <h2>Bem-vindo ao GuiadosJogos</h2>
+    <p>Escolha um jogo para ver dicas, códigos e outras informações.</p>
+
+    <!-- Categorias -->
+    <div class="post-card" onclick="showPage('freefire')">
+      <h3>🔥 Free Fire</h3>
+      <p>Dicas, códigos e sensibilidade do Free Fire.</p>
+    </div>
+    <div class="post-card" onclick="showPage('roblox')">
+      <h3>🟨 Roblox</h3>
+      <p>Formas legais de conseguir Robux e códigos ativos.</p>
+    </div>
+  </section>
+</div>
+
+<!-- PÁGINA DICAS -->
+<div class="container" id="dicas">
+  <section>
+    <h2>Dicas de Jogos</h2>
+    <p>Aqui você pode colocar todas as dicas de Free Fire, Roblox e outros jogos.</p>
+  </section>
+</div>
+
+<!-- PÁGINA CÓDIGOS -->
+<div class="container" id="codigos">
+  <section>
+    <h2>Códigos Ativos</h2>
+    <p>Aqui você pode colocar códigos, Robux ou itens grátis.</p>
+  </section>
+</div>
+
+<!-- PÁGINA FREE FIRE -->
+<div class="container" id="freefire">
+  <section>
+    <!-- ANÚNCIO NO INÍCIO -->
+    <div class="ad-container">
+      <ins class="adsbygoogle"
+           style="display:block"
+           data-ad-client="ca-pub-SEU_CODIGO"
+           data-ad-slot="SEU_SLOT"
+           data-ad-format="auto"
+           data-full-width-responsive="true"></ins>
+      <script>
+           (adsbygoogle = window.adsbygoogle || []).push({});
+      </script>
+    </div>
+
+    <h2>🔥 Melhor Sensibilidade Free Fire</h2>
+    <p>Encontrar a melhor sensibilidade no Free Fire é essencial para quem quer subir capa, melhorar a mira e jogar melhor, principalmente em celular fraco.</p>
+    <p>Neste guia do GuiadosJogos, você vai aprender as melhores configurações de sensi, dicas práticas e ajustes que realmente funcionam — sem usar hack ou aplicativo ilegal.</p>
+
+    <h3>🎯 O que é sensibilidade no Free Fire?</h3>
+    <p>A sensibilidade controla a velocidade da mira quando você arrasta o dedo na tela. Uma sensi bem ajustada ajuda a:</p>
+    <ul>
+      <li>Mirar mais rápido</li>
+      <li>Controlar o recuo</li>
+      <li>Aumentar a chance de subir capa</li>
+    </ul>
+    <p>⚠️ Cada celular responde de forma diferente, então use este guia como base.</p>
+
+    <h3>🔧 Melhor sensibilidade Free Fire 2026 (padrão recomendado)</h3>
+    <ul>
+      <li>Geral: 90 – 100</li>
+      <li>Mira Ponto Vermelho: 85 – 95</li>
+      <li>Mira 2x: 75 – 85</li>
+      <li>Mira 4x: 65 – 75</li>
+      <li>Mira AWM: 50 – 60</li>
+      <li>Olhadinha: 60 – 70</li>
+    </ul>
+    <p>👉 Ajuste aos poucos conforme sua necessidade.</p>
+
+    <h3>📱 Sensibilidade para celular fraco</h3>
+    <ul>
+      <li>Geral: 85</li>
+      <li>Ponto Vermelho: 80</li>
+      <li>Mira 2x: 70</li>
+      <li>Mira 4x: 60</li>
+      <li>AWM: 45</li>
+      <li>Olhadinha: 55</li>
+    </ul>
+
+    <h3>🧠 Dicas para subir capa no Free Fire</h3>
+    <ul>
+      <li>✔ Sempre puxe a mira levemente para cima</li>
+      <li>✔ Use armas com bom controle (MP40, SMG, M1014)</li>
+      <li>✔ Evite atirar agachado</li>
+      <li>✔ Jogue no modo treinamento para ajustar a sensi</li>
+      <li>✔ Não copie sensi de pro player sem testar</li>
+    </ul>
+
+    <h3>⚙️ Outras configurações importantes</h3>
+    <ul>
+      <li>Gráficos: Suave</li>
+      <li>Alta taxa de FPS: Ativada</li>
+      <li>Som: Alto</li>
+      <li>HUD: Ajustado ao seu dedo</li>
+    </ul>
+
+    <h3>🚫 É possível subir capa sem hack?</h3>
+    <p>Sim ✅</p>
+    <ul>
+      <li>Banir sua conta</li>
+      <li>Estragar sua experiência</li>
+      <li>Dar vantagem injusta</li>
+    </ul>
+    <p>👉 Todas as dicas deste site são 100% legais.</p>
+
+    <h3>✅ Conclusão</h3>
+    <p>A melhor sensibilidade Free Fire é aquela que se adapta ao seu celular e ao seu estilo de jogo. Treine bastante e ajuste aos poucos.</p>
+  </section>
+</div>
+
+<!-- PÁGINA ROBLOX -->
+<div class="container" id="roblox">
+  <section>
+    <!-- ANÚNCIO NO INÍCIO -->
+    <div class="ad-container">
+      <ins class="adsbygoogle"
+           style="display:block"
+           data-ad-client="ca-pub-SEU_CODIGO"
+           data-ad-slot="SEU_SLOT"
+           data-ad-format="auto"
+           data-full-width-responsive="true"></ins>
+      <script>
+           (adsbygoogle = window.adsbygoogle || []).push({});
+      </script>
+    </div>
+
+    <h2>🟨 Formas Legais e Seguras de Conseguir Robux</h2>
+
+    <p>💡 Formas legais e seguras de conseguir Robux grátis (ou sem gastar dinheiro diretamente). Não existe método mágico — tudo fora disso é golpe.</p>
+
+    <h3 id="rb-criar-jogos">1️⃣ Criar Jogos no Roblox</h3>
+    <ul>
+      <li>🎫 Game Pass</li>
+      <li>🛒 Produtos de desenvolvedor</li>
+      <li>🏰 Servidores VIP</li>
+    </ul>
+
+    <h3 id="rb-vender-itens">2️⃣ Vender Itens no Catálogo (UGC / Roupas)</h3>
+    <ul>
+      <li>👕 Criar camisetas, camisas e calças</li>
+      <li>💎 É necessário ter Roblox Premium</li>
+      <li>💰 Cada venda gera Robux</li>
+    </ul>
+
+    <h3 id="rb-eventos">3️⃣ Eventos Oficiais do Roblox</h3>
+    <ul>
+      <li>🎉 Alguns eventos dão itens gratuitos</li>
+      <li>🔄 Alguns itens podem ser revendidos</li>
+    </ul>
+
+    <h3 id="rb-grupos">4️⃣ Grupos no Roblox</h3>
+    <ul>
+      <li>🎁 Alguns grupos fazem sorteios de Robux</li>
+      <li>💵 Outros pagam jogadores por participar de jogos</li>
+      <li>✅ Sempre verifique se o grupo é confiável</li>
+    </ul>
+
+    <h3 id="rb-rewards">5️⃣ Microsoft Rewards (método legal)</h3>
+    <ul>
+      <li>🏆 Ganhe pontos completando tarefas</li>
+      <li>🎫 Troque os pontos por cartão presente do Roblox</li>
+    </ul>
+
+    <h3 id="rb-trade">6️⃣ Trocas (Trade)</h3>
+    <ul>
+      <li>🔄 Exclusivo para quem tem Roblox Premium</li>
+      <li>💎 Comprar itens limitados e revendê-los mais caros</li>
+    </ul>
+
+    <h3 id="rb-golpes">⚠️ Atenção — evite golpes</h3>
+    <ul>
+      <li>🔒 Sites que pedem login ou cookies</li>
+      <li>⚠️ Geradores de Robux</li>
+      <li>📦 APKs, scripts ou hacks</li>
+      <li>📱 Apps que prometem Robux infinito</li>
+    </ul>
+
+    <p>✅ Resumo: a única forma 100% segura é criando algo dentro do Roblox ou usando recompensas oficiais.</p>
+  </section>
+</div>
+
+<!-- PRIVACIDADE -->
+<div class="container" id="privacidade">
+  <section>
+    <h2>Política de Privacidade</h2>
+    <ul>
+      <li>Não coletamos dados pessoais sem consentimento.</li>
+      <li>Usamos cookies apenas para funcionalidade e anúncios.</li>
+      <li>O site utiliza Google AdSense de forma segura.</li>
+      <li>Não nos responsabilizamos por sites externos linkados.</li>
+    </ul>
+  </section>
+</div>
+
+<!-- TERMOS -->
+<div class="container" id="termos">
+  <section>
+    <h2>Termos de Uso</h2>
+    <ul>
+      <li>Todo conteúdo é protegido por direitos autorais.</li>
+      <li>Uso do site apenas para fins legais.</li>
+      <li>Não oferecemos hacks ou cheats.</li>
+      <li>AdSense pode exibir anúncios e coletar dados anônimos.</li>
+      <li>Podemos alterar os termos a qualquer momento.</li>
+    </ul>
+  </section>
+</div>
+
+<footer>
+  <p>© 2026 GuiadosJogos | <a onclick="showPage('inicio')">Início</a> | <a onclick="showPage('privacidade')">Política</a> | <a onclick="showPage('termos')">Termos</a></p>
+  <p>Este site não oferece hacks ou métodos ilegais.</p>
+</footer>
+
+<button class="top-btn" onclick="window.scrollTo({top:0, behavior:'smooth'})">Topo ↑</button>
+
+</body>
+</html>
